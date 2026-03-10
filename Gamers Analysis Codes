@@ -1,0 +1,183 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "b58c4da8-2f3f-48a6-9ffe-8a0fe00603ed",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "data ={ \"Employee name\":(\"Alice\",\"Bob\", \"Charlie\", \"David\", \"Eva\", \"Frank\", \"Grace\"),\n",
+    "       \"Department\": (\"HR\",\"IT\",\"Finance\",\"IT\",\"HR\",\"Finance\",\"IT\",\"HR\"),\n",
+    "        \"Salary\": (50000,70000,60000,80000,52000,65000,75000,48000),\n",
+    "        \"Years_Experience\":(2,5,4,6,3,5,7,2) }\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "9dbd9ee4-cd5c-4218-a12f-96dacd13b1db",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Create Variable "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "634dacaf-c517-447b-88cd-2facd9c6b330",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Company_name: Tangsten Tech Limited\n",
+      "Total employees: 8\n",
+      "50000+70000+60000+80000+52000+65000+75000+48000= 500000\n",
+      "500000 / 8 = 62500.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "Company_name= \"Tangsten Tech Limited\"\n",
+    "Total_Employees= 8\n",
+    "Total_Salary_Payout= 50000+70000+60000+80000+52000+65000+75000+48000\n",
+    "Average_Salary= Total= Total_Salary_Payout/ Total_Employees\n",
+    "\n",
+    "print(\"Company_name:\",Company_name)\n",
+    "print(\"Total employees:\", Total_Employees)\n",
+    "print(\"50000+70000+60000+80000+52000+65000+75000+48000=\", Total_Salary_Payout)\n",
+    "print(Total_Salary_Payout,\"/\",Total_Employees,\"=\",Average_Salary)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "a2fa72da-2fe5-4dbf-ac97-3367f20f1a27",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Company_name: Tangsten Tech Limited\n",
+      "Total employees: 8\n",
+      "Total Salary Payout: 500000\n",
+      "Average Salary: 62500.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"Company_name:\",Company_name)\n",
+    "print(\"Total employees:\",Total_Employees)\n",
+    "print(\"Total Salary Payout:\",Total_Salary_Payout)\n",
+    "print(\"Average Salary:\",Average_Salary)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "0ecbf4da-645b-4054-a988-5aa5868da546",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Data Analysis"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "f538541d-64d2-463b-9eb7-528a49b4fcf9",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import pandas as pd\n",
+    "data ={ \n",
+    "    \"Employee name\":(\"Alice\",\"Bob\", \"Charlie\", \"David\", \"Eva\", \"Frank\", \"Grace\",\"Henry\"),\n",
+    "    \"Department\": (\"HR\",\"IT\",\"Finance\",\"IT\",\"HR\",\"Finance\",\"IT\",\"HR\"),\n",
+    "    \"Salary\": (50000,70000,60000,80000,52000,65000,75000,48000),\n",
+    "    \"Years_Experience\":(2,5,4,6,3,5,7,2) \n",
+    "}\n",
+    "\n",
+    "df= pd.DataFrame(data)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "303887fd-cd93-4ef9-810d-d82b3f0714b2",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#Dispalay the first 5 rows"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "d18d9912-280b-45d8-a11f-18de282cc282",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "First 5 rows:\n",
+      "  Employee name Department  Salary  Years_Experience\n",
+      "0         Alice         HR   50000                 2\n",
+      "1           Bob         IT   70000                 5\n",
+      "2       Charlie    Finance   60000                 4\n",
+      "3         David         IT   80000                 6\n",
+      "4           Eva         HR   52000                 3\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"First 5 rows:\")\n",
+    "print(df.head())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "bb7d18f2-af7e-439f-927c-e30401f5660c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Show the summary of statistics"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "bc7ba0a5-96ad-4135-abc7-95722e819cdc",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
